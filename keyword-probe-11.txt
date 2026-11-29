@@ -1,0 +1,1 @@
+Closing keywords [real] test (ADR-0072).
